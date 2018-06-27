@@ -14,3 +14,6 @@
   - What are GameObjects
   - How can I use GameObjects and Layers?
   - Important functions
+### 5. Controller
+  - What is a controller?
+  - How does the controller class work?
